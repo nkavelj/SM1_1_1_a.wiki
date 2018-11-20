@@ -1,1 +1,1 @@
-Welcome to the SM1_1_1_a wiki! [[Readme|Readme Page]]
+Welcome to the SM1_1_1_a wiki!
